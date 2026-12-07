@@ -30,5 +30,5 @@ Il progetto nasce con un approccio pragmatico e ingegneristico: trasformare flus
 
 ### Backtesting & Modelli Quantitativi
 | Esempio 1 | Esempio 2 | Esempio 3 |
-| :---: | :---: |
+| :---: | :---: | :---: |
 | ![Backtest 1](backtest_example_1.JPG) | ![Backtest 2](backtest_example_2.JPG) | ![Backtest 3](backtest_example_3.JPG) |
