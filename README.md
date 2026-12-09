@@ -16,8 +16,7 @@ Il risultato finale è un assistente virtuale privato, utilizzato esclusivamente
 
 ## Overview del progetto
 
-|| 
-| :---: | 
+
 | ![Overview](infografica_automiamo.jpg) |
 
 
