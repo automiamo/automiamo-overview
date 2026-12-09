@@ -14,6 +14,13 @@ Il risultato finale è un assistente virtuale privato, utilizzato esclusivamente
 > ⚠️ **Disclaimer:** Tutto ciò che riguarda questo progetto — inclusi codice, metriche, analisi giornaliere, backtest, modelli predittivi e ogni tipo di contenuto eventualmente pubblicato — ha finalità **puramente informative, didattiche e di ricerca personale**. **Non costituisce in alcun modo consulenza finanziaria, sollecitazione al pubblico risparmio o raccomandazione di investimento.**
 ---
 
+## Overview del progetto
+
+|| 
+| :---: | 
+| ![Overview](infografica_automiamo.jpg) |
+
+
 ## Esempi di Output e Analisi
 
 ### Analisi Tecnica
